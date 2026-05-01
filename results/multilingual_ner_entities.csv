@@ -1,0 +1,276 @@
+language,model,text_id,entity_text,entity_label,word_count
+English,spaCy xx_ent_wiki_sm,0,IPCC,MISC,66
+English,spaCy xx_ent_wiki_sm,0,Sixth Assessment Report,MISC,66
+English,spaCy xx_ent_wiki_sm,0,Celsius,PERSON,66
+English,spaCy xx_ent_wiki_sm,0,Antonio Guterres,PERSON,66
+English,spaCy xx_ent_wiki_sm,0,COP,ORG,66
+English,spaCy xx_ent_wiki_sm,1,COP28,GPE,64
+English,spaCy xx_ent_wiki_sm,1,Dubai,GPE,64
+English,spaCy xx_ent_wiki_sm,1,United Arab Emirates,ORG,64
+English,spaCy xx_ent_wiki_sm,2,World Bank,ORG,58
+English,spaCy xx_ent_wiki_sm,2,Sub-Saharan Africa,ORG,58
+English,spaCy xx_ent_wiki_sm,2,South Asia,GPE,58
+English,spaCy xx_ent_wiki_sm,2,World Bank,ORG,58
+English,spaCy xx_ent_wiki_sm,2,Ajay Banga,PERSON,58
+English,spaCy xx_ent_wiki_sm,3,Jordan,PERSON,51
+English,spaCy xx_ent_wiki_sm,3,National Climate Change Policy,ORG,51
+English,spaCy xx_ent_wiki_sm,3,Ministry of Environment,ORG,51
+English,spaCy xx_ent_wiki_sm,3,UNDP,ORG,51
+English,spaCy xx_ent_wiki_sm,3,European Union,ORG,51
+English,spaCy xx_ent_wiki_sm,4,UNFCCC,ORG,56
+English,spaCy xx_ent_wiki_sm,4,Simon Stiell,PERSON,56
+English,spaCy xx_ent_wiki_sm,4,Bonn Climate Change Conference,ORG,56
+English,spaCy xx_ent_wiki_sm,4,Paris Agreement,ORG,56
+English,spaCy xx_ent_wiki_sm,4,NDCs,MISC,56
+English,spaCy xx_ent_wiki_sm,5,European Union,ORG,60
+English,spaCy xx_ent_wiki_sm,5,Carbon Border Adjustment Mechanism,MISC,60
+English,spaCy xx_ent_wiki_sm,5,EU,ORG,60
+English,spaCy xx_ent_wiki_sm,6,United Nations General Assembly,ORG,59
+English,spaCy xx_ent_wiki_sm,6,Climate Ambition Summit,MISC,59
+English,spaCy xx_ent_wiki_sm,6,New York,GPE,59
+English,spaCy xx_ent_wiki_sm,6,Paris Agreement,ORG,59
+English,spaCy xx_ent_wiki_sm,7,FAO,ORG,62
+English,spaCy xx_ent_wiki_sm,7,State of Food and Agriculture,ORG,62
+English,spaCy xx_ent_wiki_sm,7,FAO,ORG,62
+English,spaCy xx_ent_wiki_sm,7,Qu Dongyu,PERSON,62
+English,spaCy xx_ent_wiki_sm,8,Green Climate Fund,ORG,61
+English,spaCy xx_ent_wiki_sm,8,Songdo,GPE,61
+English,spaCy xx_ent_wiki_sm,8,South Korea,GPE,61
+English,spaCy xx_ent_wiki_sm,8,Bangladesh,GPE,61
+English,spaCy xx_ent_wiki_sm,8,Congo Basin,GPE,61
+English,spaCy xx_ent_wiki_sm,8,Jordan,GPE,61
+English,spaCy xx_ent_wiki_sm,9,China's,MISC,59
+English,spaCy xx_ent_wiki_sm,9,Xie Zhenhua,PERSON,59
+English,spaCy xx_ent_wiki_sm,9,US Climate Envoy,ORG,59
+English,spaCy xx_ent_wiki_sm,9,John Kerry,PERSON,59
+English,spaCy xx_ent_wiki_sm,9,Sunnylands,GPE,59
+English,spaCy xx_ent_wiki_sm,9,California,GPE,59
+English,spaCy xx_ent_wiki_sm,9,Paris Agreement,ORG,59
+English,spaCy xx_ent_wiki_sm,9,COP28,MISC,59
+English,spaCy xx_ent_wiki_sm,10,NASA,ORG,60
+English,spaCy xx_ent_wiki_sm,10,Goddard Institute for Space Studies,ORG,60
+English,spaCy xx_ent_wiki_sm,10,Celsius,PERSON,60
+English,spaCy xx_ent_wiki_sm,10,El Nino,GPE,60
+English,spaCy xx_ent_wiki_sm,10,Southern Europe,GPE,60
+English,spaCy xx_ent_wiki_sm,10,North Africa,GPE,60
+English,spaCy xx_ent_wiki_sm,10,Middle East,GPE,60
+English,spaCy xx_ent_wiki_sm,11,Science,MISC,64
+English,spaCy xx_ent_wiki_sm,11,Greenland Ice Sheet,ORG,64
+English,spaCy xx_ent_wiki_sm,11,GRACE,MISC,64
+English,spaCy xx_ent_wiki_sm,11,GRACE-FO,MISC,64
+English,spaCy xx_ent_wiki_sm,12,Arctic,GPE,66
+English,spaCy xx_ent_wiki_sm,12,National Snow and,ORG,66
+English,spaCy xx_ent_wiki_sm,12,Boulder,GPE,66
+English,spaCy xx_ent_wiki_sm,12,Colorado,GPE,66
+English,spaCy xx_ent_wiki_sm,12,Arctic,GPE,66
+English,spaCy xx_ent_wiki_sm,13,Great Barrier Reef Foundation,GPE,62
+English,spaCy xx_ent_wiki_sm,13,Celsius,PERSON,62
+English,spaCy xx_ent_wiki_sm,13,surveyed,GPE,62
+English,spaCy xx_ent_wiki_sm,14,Max Planck Institute for Meteorology,ORG,65
+English,spaCy xx_ent_wiki_sm,14,Nature Geoscience,MISC,65
+English,spaCy xx_ent_wiki_sm,14,Atlantic Meridional Overturning Circulation,ORG,65
+English,spaCy xx_ent_wiki_sm,14,AMOC,ORG,65
+English,spaCy xx_ent_wiki_sm,14,North Atlantic,GPE,65
+English,spaCy xx_ent_wiki_sm,14,Northern Europe,GPE,65
+English,spaCy xx_ent_wiki_sm,14,US East Coast,ORG,65
+English,spaCy xx_ent_wiki_sm,15,CO2,MISC,56
+English,spaCy xx_ent_wiki_sm,15,Mauna Loa Observatory,GPE,56
+English,spaCy xx_ent_wiki_sm,15,Hawaii,GPE,56
+English,spaCy xx_ent_wiki_sm,15,NOAA,ORG,56
+English,spaCy xx_ent_wiki_sm,16,University of Leeds,ORG,66
+English,spaCy xx_ent_wiki_sm,16,Geophysical Research Letters,ORG,66
+English,spaCy xx_ent_wiki_sm,16,Himalayan,PERSON,66
+English,spaCy xx_ent_wiki_sm,17,World Meteorological Organization,ORG,60
+English,spaCy xx_ent_wiki_sm,17,WMO,ORG,60
+English,spaCy xx_ent_wiki_sm,17,Celeste Saulo,PERSON,60
+English,spaCy xx_ent_wiki_sm,18,Proceedings of the National Academy of Sciences,MISC,66
+English,spaCy xx_ent_wiki_sm,18,Siberia,GPE,66
+English,spaCy xx_ent_wiki_sm,18,Alaska,GPE,66
+English,spaCy xx_ent_wiki_sm,18,CO2,MISC,66
+English,spaCy xx_ent_wiki_sm,19,Potsdam Institute for Climate Impact Research,ORG,60
+English,spaCy xx_ent_wiki_sm,19,Greenland Ice Sheet,ORG,60
+English,spaCy xx_ent_wiki_sm,19,West Antarctic Ice Sheet,ORG,60
+English,spaCy xx_ent_wiki_sm,19,Atlantic Meridional Overturning Circulation,ORG,60
+English,spaCy xx_ent_wiki_sm,19,Science,MISC,60
+Arabic,spaCy xx_ent_wiki_sm,0,وأكد التقرير,PERSON,56
+Arabic,spaCy xx_ent_wiki_sm,1,وقّع الأردن,MISC,53
+Arabic,spaCy xx_ent_wiki_sm,1,وأكد وزير,PERSON,53
+Arabic,spaCy xx_ent_wiki_sm,2,,,48
+Arabic,spaCy xx_ent_wiki_sm,3,,,45
+Arabic,spaCy xx_ent_wiki_sm,4,ويرتبط,PERSON,41
+Arabic,spaCy xx_ent_wiki_sm,5,وتهدف,MISC,44
+Arabic,spaCy xx_ent_wiki_sm,5,دول,ORG,44
+Arabic,spaCy xx_ent_wiki_sm,6,يُدار,MISC,46
+Arabic,spaCy xx_ent_wiki_sm,7,وساهمت,PERSON,51
+Arabic,spaCy xx_ent_wiki_sm,8,نُشرت,MISC,45
+Arabic,spaCy xx_ent_wiki_sm,9,ويمثل,GPE,46
+Arabic,spaCy xx_ent_wiki_sm,10,وثّق,ORG,39
+Arabic,spaCy xx_ent_wiki_sm,10,وتجاوزت درجات,PERSON,39
+Arabic,spaCy xx_ent_wiki_sm,11,,,42
+Arabic,spaCy xx_ent_wiki_sm,12,,,47
+Arabic,spaCy xx_ent_wiki_sm,13,ودُفعت,MISC,44
+Arabic,spaCy xx_ent_wiki_sm,14,قدّر,GPE,45
+Arabic,spaCy xx_ent_wiki_sm,15,,,51
+Arabic,spaCy xx_ent_wiki_sm,16,وأفادت دائرة,PERSON,51
+Arabic,spaCy xx_ent_wiki_sm,17,متر مكعب,PERSON,47
+Arabic,spaCy xx_ent_wiki_sm,17,ويهدد الجمع,PERSON,47
+Arabic,spaCy xx_ent_wiki_sm,18,وقُدرت,MISC,43
+Arabic,spaCy xx_ent_wiki_sm,19,حذّر,MISC,46
+Arabic,spaCy xx_ent_wiki_sm,19,قد خفض,PERSON,46
+English,HF xlm-roberta-wikiann,0,Antonio Guterres,PERSON,66
+English,HF xlm-roberta-wikiann,0,COP,ORG,66
+English,HF xlm-roberta-wikiann,1,COP,ORG,64
+English,HF xlm-roberta-wikiann,1,Dubai,GPE,64
+English,HF xlm-roberta-wikiann,1,United Arab Emirates,PERSON,64
+English,HF xlm-roberta-wikiann,1,cy,PERSON,64
+English,HF xlm-roberta-wikiann,2,World Bank,ORG,58
+English,HF xlm-roberta-wikiann,2,Sub-Saharan Africa,GPE,58
+English,HF xlm-roberta-wikiann,2,South Asia,GPE,58
+English,HF xlm-roberta-wikiann,2,World Bank President,ORG,58
+English,HF xlm-roberta-wikiann,2,Ajay Banga,PERSON,58
+English,HF xlm-roberta-wikiann,3,National Climate Change Policy,ORG,51
+English,HF xlm-roberta-wikiann,3,Ministry of Environment,ORG,51
+English,HF xlm-roberta-wikiann,3,UNDP,ORG,51
+English,HF xlm-roberta-wikiann,3,European Union,ORG,51
+English,HF xlm-roberta-wikiann,4,UNFCCC Executive Secretary,ORG,56
+English,HF xlm-roberta-wikiann,4,Simon Stiell,PERSON,56
+English,HF xlm-roberta-wikiann,4,Bonn Climate Change Conference,ORG,56
+English,HF xlm-roberta-wikiann,4,Paris Agreement,ORG,56
+English,HF xlm-roberta-wikiann,5,European Union,ORG,60
+English,HF xlm-roberta-wikiann,5,s,ORG,60
+English,HF xlm-roberta-wikiann,5,Carbon Border Adjustment Mechanism,ORG,60
+English,HF xlm-roberta-wikiann,5,EU climate ambition,ORG,60
+English,HF xlm-roberta-wikiann,6,United Nations General Assembly,ORG,59
+English,HF xlm-roberta-wikiann,6,Climate Ambition Summit,ORG,59
+English,HF xlm-roberta-wikiann,6,New York,GPE,59
+English,HF xlm-roberta-wikiann,6,Paris Agreement,ORG,59
+English,HF xlm-roberta-wikiann,7,FAO,ORG,62
+English,HF xlm-roberta-wikiann,7,State of Food and Agriculture 2023,ORG,62
+English,HF xlm-roberta-wikiann,7,Qu Dongyu,PERSON,62
+English,HF xlm-roberta-wikiann,8,Green Climate Fund,ORG,61
+English,HF xlm-roberta-wikiann,8,Songdo,GPE,61
+English,HF xlm-roberta-wikiann,8,South Korea,GPE,61
+English,HF xlm-roberta-wikiann,8,Bangladesh,GPE,61
+English,HF xlm-roberta-wikiann,8,Congo Basin,GPE,61
+English,HF xlm-roberta-wikiann,8,Jordan,GPE,61
+English,HF xlm-roberta-wikiann,9,China's Special Envoy for Climate Change,ORG,59
+English,HF xlm-roberta-wikiann,9,Xie Zhenhua,PERSON,59
+English,HF xlm-roberta-wikiann,9,US Climate Envoy,ORG,59
+English,HF xlm-roberta-wikiann,9,John Kerry,PERSON,59
+English,HF xlm-roberta-wikiann,9,"Sunnylands, California",GPE,59
+English,HF xlm-roberta-wikiann,9,Paris Agreement,ORG,59
+English,HF xlm-roberta-wikiann,9,COP28,ORG,59
+English,HF xlm-roberta-wikiann,10,NASA,ORG,60
+English,HF xlm-roberta-wikiann,10,Goddard Institute for Space Studies,ORG,60
+English,HF xlm-roberta-wikiann,10,El Nino,ORG,60
+English,HF xlm-roberta-wikiann,10,Southern Europe,GPE,60
+English,HF xlm-roberta-wikiann,10,North Africa,GPE,60
+English,HF xlm-roberta-wikiann,10,Middle East,GPE,60
+English,HF xlm-roberta-wikiann,11,Science,ORG,64
+English,HF xlm-roberta-wikiann,11,Greenland Ice,GPE,64
+English,HF xlm-roberta-wikiann,11,She,ORG,64
+English,HF xlm-roberta-wikiann,11,et,GPE,64
+English,HF xlm-roberta-wikiann,11,satellite gravimetry,ORG,64
+English,HF xlm-roberta-wikiann,11,GRACE,ORG,64
+English,HF xlm-roberta-wikiann,11,GRACE-FO,ORG,64
+English,HF xlm-roberta-wikiann,12,Arctic sea ice extent,GPE,66
+English,HF xlm-roberta-wikiann,12,National Snow and Ice Data Center,ORG,66
+English,HF xlm-roberta-wikiann,12,"Boulder, Colorado",GPE,66
+English,HF xlm-roberta-wikiann,12,Ar,GPE,66
+English,HF xlm-roberta-wikiann,13,biologi,ORG,62
+English,HF xlm-roberta-wikiann,13,Great Barrier Reef Foundation,ORG,62
+English,HF xlm-roberta-wikiann,14,Max Planck Institute for Meteorology,ORG,65
+English,HF xlm-roberta-wikiann,14,Nature Geoscience,ORG,65
+English,HF xlm-roberta-wikiann,14,Atlantic Meridional Overturning Circulation,ORG,65
+English,HF xlm-roberta-wikiann,14,North Atlantic,GPE,65
+English,HF xlm-roberta-wikiann,14,Northern Europe,GPE,65
+English,HF xlm-roberta-wikiann,14,US East Coast,GPE,65
+English,HF xlm-roberta-wikiann,15,Atmos,ORG,56
+English,HF xlm-roberta-wikiann,15,CO2,ORG,56
+English,HF xlm-roberta-wikiann,15,Mauna Loa Observatory,ORG,56
+English,HF xlm-roberta-wikiann,15,Hawaii,GPE,56
+English,HF xlm-roberta-wikiann,15,NOAA,ORG,56
+English,HF xlm-roberta-wikiann,16,University of Leeds,ORG,66
+English,HF xlm-roberta-wikiann,16,Geophysical Research Letters,ORG,66
+English,HF xlm-roberta-wikiann,16,Himalaya,GPE,66
+English,HF xlm-roberta-wikiann,17,World Meteorological Organization,ORG,60
+English,HF xlm-roberta-wikiann,17,mean sea level,ORG,60
+English,HF xlm-roberta-wikiann,17,The,ORG,60
+English,HF xlm-roberta-wikiann,17,r,ORG,60
+English,HF xlm-roberta-wikiann,17,expansion of ocean water,ORG,60
+English,HF xlm-roberta-wikiann,17,Cele,PERSON,60
+English,HF xlm-roberta-wikiann,17,ste Saulo,PERSON,60
+English,HF xlm-roberta-wikiann,18,Proceedings of the National Academy of Sciences,ORG,66
+English,HF xlm-roberta-wikiann,18,Siberia,GPE,66
+English,HF xlm-roberta-wikiann,18,Alaska,GPE,66
+English,HF xlm-roberta-wikiann,18,CO,ORG,66
+English,HF xlm-roberta-wikiann,18,met,ORG,66
+English,HF xlm-roberta-wikiann,19,Potsdam Institute for Climate Impact Research,ORG,60
+English,HF xlm-roberta-wikiann,19,Greenland Ice Sheet,GPE,60
+English,HF xlm-roberta-wikiann,19,West Antarctic Ice Sheet,GPE,60
+English,HF xlm-roberta-wikiann,19,Atlantic Meridional Overturning Circulation,GPE,60
+English,HF xlm-roberta-wikiann,19,Science,ORG,60
+Arabic,HF xlm-roberta-wikiann,0,الهيئة الحكومية الدولية المعنية بتغير المناخ,ORG,56
+Arabic,HF xlm-roberta-wikiann,1,الأردن,GPE,53
+Arabic,HF xlm-roberta-wikiann,1,البنك الدولي,ORG,53
+Arabic,HF xlm-roberta-wikiann,1,وادي الأردن,GPE,53
+Arabic,HF xlm-roberta-wikiann,1,البيئة الأردن,PERSON,53
+Arabic,HF xlm-roberta-wikiann,2,مؤتمر الأطراف الثامن والعشرين,ORG,48
+Arabic,HF xlm-roberta-wikiann,2,دبي,GPE,48
+Arabic,HF xlm-roberta-wikiann,3,منظمة الأغذية والزراعة,ORG,45
+Arabic,HF xlm-roberta-wikiann,3,المناخ,GPE,45
+Arabic,HF xlm-roberta-wikiann,4,الأمم المتحدة,ORG,41
+Arabic,HF xlm-roberta-wikiann,4,كونمينغ-مونتريال العالمي للتنوع البيولوجي,ORG,41
+Arabic,HF xlm-roberta-wikiann,5,الاتحاد الأوروبي,ORG,44
+Arabic,HF xlm-roberta-wikiann,5,تعديل,ORG,44
+Arabic,HF xlm-roberta-wikiann,5,حدود الكربون,ORG,44
+Arabic,HF xlm-roberta-wikiann,6,البرلمان الأردني,ORG,46
+Arabic,HF xlm-roberta-wikiann,6,قانون الطاقة المتجددة وكفاءة الطاقة,ORG,46
+Arabic,HF xlm-roberta-wikiann,6,البنك المركزي الأردني,ORG,46
+Arabic,HF xlm-roberta-wikiann,7,معهد غودارد لدراسات الفضاء,ORG,51
+Arabic,HF xlm-roberta-wikiann,7,ناسا,ORG,51
+Arabic,HF xlm-roberta-wikiann,7,جنوب أوروبا,GPE,51
+Arabic,HF xlm-roberta-wikiann,7,شمال أفريقيا,GPE,51
+Arabic,HF xlm-roberta-wikiann,7,شرق الأوسط,GPE,51
+Arabic,HF xlm-roberta-wikiann,8,ساينس,ORG,45
+Arabic,HF xlm-roberta-wikiann,8,ال,GPE,45
+Arabic,HF xlm-roberta-wikiann,8,غطاء الجليدي,GPE,45
+Arabic,HF xlm-roberta-wikiann,8,غرينلاند,GPE,45
+Arabic,HF xlm-roberta-wikiann,8,سطح البحر,ORG,45
+Arabic,HF xlm-roberta-wikiann,9,ث,ORG,46
+Arabic,HF xlm-roberta-wikiann,9,اني أكسيد الكربون,ORG,46
+Arabic,HF xlm-roberta-wikiann,9,لاف,ORG,46
+Arabic,HF xlm-roberta-wikiann,9,للإدارة الوطنية للمحيطات والغلاف الجوي,ORG,46
+Arabic,HF xlm-roberta-wikiann,9,الثورة الصناعية,ORG,46
+Arabic,HF xlm-roberta-wikiann,10,الأحياء البحرية,ORG,39
+Arabic,HF xlm-roberta-wikiann,10,الحيد المرجاني العظيم,GPE,39
+Arabic,HF xlm-roberta-wikiann,11,معهد بوتسدام لأبحاث,ORG,42
+Arabic,HF xlm-roberta-wikiann,11,الغطاء الجليدي,GPE,42
+Arabic,HF xlm-roberta-wikiann,11,غرينلاند,GPE,42
+Arabic,HF xlm-roberta-wikiann,11,القارة القطبية الجنوبية,GPE,42
+Arabic,HF xlm-roberta-wikiann,11,التربة الصقيعية,GPE,42
+Arabic,HF xlm-roberta-wikiann,11,سيبيريا,GPE,42
+Arabic,HF xlm-roberta-wikiann,12,المنظمة العالمية للأرصاد الجوية,ORG,47
+Arabic,HF xlm-roberta-wikiann,12,مستوى سطح البحر العالمي,ORG,47
+Arabic,HF xlm-roberta-wikiann,13,القمر الاصطناعي كوبرنيكوس,ORG,44
+Arabic,HF xlm-roberta-wikiann,13,الثورة الصناعية,ORG,44
+Arabic,HF xlm-roberta-wikiann,13,ظاهر,GPE,44
+Arabic,HF xlm-roberta-wikiann,13,النينو,GPE,44
+Arabic,HF xlm-roberta-wikiann,13,صحراء الكبرى,GPE,44
+Arabic,HF xlm-roberta-wikiann,13,القارة القطبية الجنوبية,GPE,44
+Arabic,HF xlm-roberta-wikiann,14,مشروع الكربون العالمي,ORG,45
+Arabic,HF xlm-roberta-wikiann,14,ثاني أكسيد الكربون,ORG,45
+Arabic,HF xlm-roberta-wikiann,14,الهند,GPE,45
+Arabic,HF xlm-roberta-wikiann,14,ين,GPE,45
+Arabic,HF xlm-roberta-wikiann,15,البحر الميت,GPE,51
+Arabic,HF xlm-roberta-wikiann,15,نهر الأردن,GPE,51
+Arabic,HF xlm-roberta-wikiann,16,دائرة الأرصاد الجوية الأردنية,ORG,51
+Arabic,HF xlm-roberta-wikiann,17,الأردن,GPE,47
+Arabic,HF xlm-roberta-wikiann,17,,ORG,47
+Arabic,HF xlm-roberta-wikiann,17,وادي الأردن,GPE,47
+Arabic,HF xlm-roberta-wikiann,18,درنة بليبيا,GPE,43
+Arabic,HF xlm-roberta-wikiann,18,دان,PERSON,43
+Arabic,HF xlm-roberta-wikiann,19,الهيئة الحكومية الدولية,ORG,46
+Arabic,HF xlm-roberta-wikiann,19,بتغير المناخ,ORG,46
+Arabic,HF xlm-roberta-wikiann,19,جنوب آسيا,GPE,46
+Arabic,HF xlm-roberta-wikiann,19,أفريقيا جنوب الصحراء,GPE,46
