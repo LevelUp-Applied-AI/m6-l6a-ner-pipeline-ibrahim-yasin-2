@@ -3,3 +3,7 @@ transformers>=4.30
 pandas
 numpy
 pytest
+torch>=2.2,<3.0
+transformers<4.50
+scikit-learn
+matplotlib
