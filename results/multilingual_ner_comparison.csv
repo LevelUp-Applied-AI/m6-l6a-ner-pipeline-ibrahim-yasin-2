@@ -1,0 +1,5 @@
+language,model,total_entities,entity_density_per_100_words,entity_counts_by_type,example_entities,no_entities_rate
+Arabic,HF xlm-roberta-wikiann,64,6.88,"{'ORG': 33, 'GPE': 29, 'PERSON': 2}","[{'entity_text': 'الهيئة الحكومية الدولية المعنية بتغير المناخ', 'entity_label': 'ORG'}, {'entity_text': 'الأردن', 'entity_label': 'GPE'}, {'entity_text': 'البنك الدولي', 'entity_label': 'ORG'}]",0.0
+Arabic,spaCy xx_ent_wiki_sm,20,2.15,"{'PERSON': 9, 'MISC': 7, 'ORG': 2, 'GPE': 2}","[{'entity_text': 'وأكد التقرير', 'entity_label': 'PERSON'}, {'entity_text': 'وقّع الأردن', 'entity_label': 'MISC'}, {'entity_text': 'وأكد وزير', 'entity_label': 'PERSON'}]",0.25
+English,HF xlm-roberta-wikiann,93,7.62,"{'PERSON': 10, 'ORG': 55, 'GPE': 28}","[{'entity_text': 'Antonio Guterres', 'entity_label': 'PERSON'}, {'entity_text': 'COP', 'entity_label': 'ORG'}, {'entity_text': 'COP', 'entity_label': 'ORG'}]",0.0
+English,spaCy xx_ent_wiki_sm,93,7.62,"{'MISC': 15, 'PERSON': 12, 'ORG': 39, 'GPE': 27}","[{'entity_text': 'IPCC', 'entity_label': 'MISC'}, {'entity_text': 'Sixth Assessment Report', 'entity_label': 'MISC'}, {'entity_text': 'Celsius', 'entity_label': 'PERSON'}]",0.0
